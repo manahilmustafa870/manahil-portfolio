@@ -1,0 +1,5 @@
+Drop your profile image here:
+
+  profile-1.png
+
+Delete this .txt file after you've added your image.

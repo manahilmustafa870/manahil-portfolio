@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Facebook Post Automation | Manahil Mustafa</title>
+<link rel="icon" type="image/png" href="assets/images/favicon.png">
+
+<link rel="shortcut icon" href="assets/images/favicon.png">
+
+<link rel="apple-touch-icon" href="assets/images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="../project.css" />
+</head>
+
+<body>
+
+  <div class="grid-overlay"></div>
+
+  <!-- HEADER -->
+  <header class="project-header">
+
+  <a href="../index.html" class="brand">
+    <img
+      src="../assets/images/profile/profile-1.png"
+      alt="Manahil Mustafa"
+    />
+
+    <div class="brand-text">
+      <h3>Manahil Mustafa</h3>
+      <p class="mono">AI Agent Developer</p>
+    </div>
+  </a>
+
+  <nav class="top-nav">
+    <a href="../index.html">Home</a>
+    <a href="../index.html#projects" class="active">Projects</a>
+    <a href="../index.html#skills">Skills</a>
+    <a href="../index.html#about">About</a>
+    <a href="../index.html#contact">Contact</a>
+  </nav>
+
+  <a
+    href="mailto:minahilmustafa870@gmail.com"
+    class="hire-btn"
+  >
+    <span>Email Me</span>
+    <span>↗</span>
+  </a>
+
+</header>
+  <div class="project-layout">
+
+    <!-- SIDE RAIL -->
+    <aside class="side-rail">
+      <h4>Project Navigation</h4>
+
+      <div class="progress-label">
+        <span class="mono">Reading</span>
+        <span id="progressText">0%</span>
+      </div>
+      <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+
+      <ul class="rail-links">
+        <li><a href="#overview" class="active">Overview</a></li>
+        <li><a href="#problem">Problem Statement</a></li>
+        <li><a href="#solution">Solution Overview</a></li>
+        <li><a href="#workflow">Workflow Breakdown</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#output">Output</a></li>
+        <li><a href="#impact">Results & Impact</a></li>
+        <li><a href="#conclusion">Conclusion</a></li>
+      </ul>
+
+      <div class="side-tools">
+        <p>Tools Used</p>
+          <span>n8n</span>
+          <span>Meta API</span>
+          <span>WhatsApp</span>
+          <span>Google Drive</span>
+          <span>Google Sheets</span>
+      </div>
+
+      <a href="linkedin-post-automation.html" class="next-project-btn">LinkedIn Automation →</a>
+      <a href="../index.html#projects" class="back-btn">← Back to Main</a>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="project-main">
+
+      <section class="project-hero" id="overview">
+        <div>
+          <span class="badge">◆ n8n automation project</span>
+          <h1>Facebook Post Automation Agent</h1>
+          <div class="meta">
+            <span>▣ Category: Social Media Automation</span>
+            <span>◉ Difficulty: Advanced</span>
+            <span>◷ Duration: 2 Weeks</span>
+          </div>
+          <p>Completed another AI Automation workflow using n8n, integrating multiple services into a single end-to-end automated solution. This agent allows users to submit a Facebook post through WhatsApp with an image, topic, and scheduled publication time.</p>
+        </div>
+
+        <div class="hero-orb">
+          <img src="https://cdn.simpleicons.org/facebook/1877F2" alt="Facebook Post Automation" />
+        </div>
+      </section>
+
+      <section class="content-card" id="problem">
+        <h2>Problem Statement</h2>
+        <p>Social media posting often requires multiple manual steps: collecting media, writing captions, creating hashtags, saving assets, remembering post time, publishing manually, and keeping records.</p>
+        <p>This becomes time-consuming for businesses that need consistent Facebook posting and confirmation updates.</p>
+      </section>
+
+      <section class="content-card" id="solution">
+        <h2>Solution Overview</h2>
+        <p>This automation lets a user send the post image, topic, and scheduled time through WhatsApp. The workflow then retrieves the media, uploads it to Google Drive, generates a shareable file link, creates AI captions and hashtags, waits until the scheduled date and time, publishes the post to a Facebook Page, and stores all details in Google Sheets.</p>
+        <p>Once the post is successfully published, the user receives a WhatsApp confirmation.</p>
+      </section>
+
+      <section class="content-card" id="workflow">
+        <h2>Workflow Breakdown</h2>
+        <p>The full workflow connects WhatsApp Cloud API, Google Drive, AI caption generation, Facebook Graph API, Google Sheets, and n8n scheduling.</p>
+        <img class="workflow-img" src="../assets/images/projects/FB-whatsapp-post-1.png" alt="Facebook Post Automation Agent workflow" />
+        <div class="steps">
+          <div class="step"><strong>1. WhatsApp Submission</strong>User submits image, post topic, and scheduled publication time through WhatsApp.</div>
+          <div class="step"><strong>2. Media Retrieval</strong>The automation securely retrieves the media file from WhatsApp.</div>
+          <div class="step"><strong>3. Google Drive Upload</strong>The image is uploaded to Google Drive and converted into a shareable file link.</div>
+          <div class="step"><strong>4. AI Caption + Hashtags</strong>The AI agent generates a polished caption and relevant hashtags.</div>
+          <div class="step"><strong>5. Scheduled Publishing</strong>The workflow waits until the selected date and time, then publishes to Facebook Page.</div>
+          <div class="step"><strong>6. Sheet Logging + Confirmation</strong>Post details are saved in Google Sheets and a WhatsApp confirmation is sent.</div>
+        </div>
+      </section>
+
+      <section class="content-card" id="features">
+        <h2>Key Features</h2>
+        <div class="features-grid">
+            <div class="feature"><h3>WhatsApp Input</h3><p>Users submit post details directly from WhatsApp.</p></div>
+            <div class="feature"><h3>Drive Upload</h3><p>Media is stored and converted into a shareable link.</p></div>
+            <div class="feature"><h3>AI Captions</h3><p>Captions and hashtags are generated automatically.</p></div>
+            <div class="feature"><h3>Auto Publish</h3><p>Facebook post is published at the scheduled time.</p></div>
+        </div>
+      </section>
+
+      <section class="content-card" id="output">
+        <h2>Project Output</h2>
+        <p>These screens show the Facebook post automation flow, media handling, and final publishing output.</p>
+        <div class="gallery">
+          <img src="../assets/images/projects/FB-post-auto-2.png" alt="Project output" />
+          <img src="../assets/images/projects/FB-post-auto-3.png" alt="Project output" />
+        </div>
+      </section>
+
+      <section class="content-card" id="impact">
+        <h2>Results & Impact</h2>
+        <p>This project demonstrates how AI Automation and workflow orchestration can eliminate repetitive manual tasks, improve efficiency, and create reliable business processes by connecting platforms such as WhatsApp Cloud API, Facebook Graph API, Google Drive, Google Sheets, and n8n.</p>
+      </section>
+
+      <section class="content-card" id="conclusion">
+        <h2>Conclusion</h2>
+        <p>The Facebook Post Automation Agent creates a complete posting pipeline from WhatsApp input to Facebook publishing and confirmation. It is a strong example of end-to-end automation for social media operations.</p>
+      </section>
+
+      <div class="mobile-project-actions">
+        <a href="linkedin-post-automation.html">LinkedIn Automation →</a>
+        <a href="../index.html#projects">← Back to Main</a>
+      </div>
+
+    </main>
+  </div>
+
+  <script src="../project.js"></script>
+</body>
+</html>

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LinkedIn Post Automation | Manahil Mustafa</title>
+<link rel="icon" type="image/png" href="assets/images/favicon.png">
+
+<link rel="shortcut icon" href="assets/images/favicon.png">
+
+<link rel="apple-touch-icon" href="assets/images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="../project.css" />
+</head>
+
+<body>
+
+  <div class="grid-overlay"></div>
+
+  <!-- HEADER -->
+<header class="project-header">
+
+  <a href="../index.html" class="brand">
+    <img
+      src="../assets/images/profile/profile-1.png"
+      alt="Manahil Mustafa"
+    />
+
+    <div class="brand-text">
+      <h3>Manahil Mustafa</h3>
+      <p class="mono">AI Agent Developer</p>
+    </div>
+  </a>
+
+  <nav class="top-nav">
+    <a href="../index.html">Home</a>
+    <a href="../index.html#projects" class="active">Projects</a>
+    <a href="../index.html#skills">Skills</a>
+    <a href="../index.html#about">About</a>
+    <a href="../index.html#contact">Contact</a>
+  </nav>
+
+  <a
+    href="mailto:minahilmustafa870@gmail.com"
+    class="hire-btn"
+  >
+    <span>Email Me</span>
+    <span>↗</span>
+  </a>
+
+</header>
+
+  <div class="project-layout">
+
+    <!-- SIDE RAIL -->
+    <aside class="side-rail">
+      <h4>Project Navigation</h4>
+
+      <div class="progress-label">
+        <span class="mono">Reading</span>
+        <span id="progressText">0%</span>
+      </div>
+      <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+
+      <ul class="rail-links">
+        <li><a href="#overview" class="active">Overview</a></li>
+        <li><a href="#problem">Problem Statement</a></li>
+        <li><a href="#solution">Solution Overview</a></li>
+        <li><a href="#workflow">Workflow Breakdown</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#output">Output</a></li>
+        <li><a href="#impact">Results & Impact</a></li>
+        <li><a href="#conclusion">Conclusion</a></li>
+      </ul>
+
+      <div class="side-tools">
+        <p>Tools Used</p>
+          <span>n8n</span>
+          <span>LinkedIn API</span>
+          <span>Google Sheets</span>
+          <span>Google Drive</span>
+      </div>
+
+      <a href="lead-generation-automation.html" class="next-project-btn">Lead Gen Automation →</a>
+      <a href="../index.html#projects" class="back-btn">← Back to Main</a>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="project-main">
+
+      <section class="project-hero" id="overview">
+        <div>
+          <span class="badge">◆ n8n automation project</span>
+          <h1>LinkedIn Post Automation Agent</h1>
+          <div class="meta">
+            <span>▣ Category: Social Media Automation</span>
+            <span>◉ Difficulty: Advanced</span>
+            <span>◷ Duration: 2 Weeks</span>
+          </div>
+          <p>LinkedIn Post Automation with n8n. This system allows businesses to schedule and publish posts automatically on their LinkedIn Pages using prepared content from Google Sheets.</p>
+        </div>
+
+        <div class="hero-orb">
+          <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/linkedin.svg" alt="LinkedIn Post Automation" />
+        </div>
+      </section>
+
+      <section class="content-card" id="problem">
+        <h2>Problem Statement</h2>
+        <p>Businesses often prepare LinkedIn content but still have to manually remember post dates, upload images, publish captions, and update records after posting.</p>
+        <p>This manual process creates delays, duplicate posting risk, and inconsistent tracking of social media activity.</p>
+      </section>
+
+      <section class="content-card" id="solution">
+        <h2>Solution Overview</h2>
+        <p>Unlike the Facebook post automation agent where AI generates captions and hashtags before posting and sends WhatsApp confirmation, this workflow uses a different automation approach.</p>
+        <p>Businesses prepare their LinkedIn content in Google Sheets by adding the caption, hashtags, image URL, post date, and posting time. The workflow checks the schedule, downloads the image from Google Drive, publishes the post to LinkedIn, and updates the sheet once the post is successfully published.</p>
+      </section>
+
+      <section class="content-card" id="workflow">
+        <h2>Workflow Breakdown</h2>
+        <p>The complete workflow reads scheduled content, checks posting time, downloads media, publishes to LinkedIn, and prevents duplicate posting.</p>
+        <img class="workflow-img" src="../assets/images/projects/linkedin-automation-POST-1.png" alt="LinkedIn Post Automation Agent workflow" />
+        <div class="steps">
+          <div class="step"><strong>1. Read Scheduled Content</strong>Reads caption, hashtags, image URL, date, and time from Google Sheets.</div>
+          <div class="step"><strong>2. Check Posting Schedule</strong>Automatically checks whether the post date and time are ready.</div>
+          <div class="step"><strong>3. Download Image</strong>Downloads the image from Google Drive using the image URL.</div>
+          <div class="step"><strong>4. Publish to LinkedIn</strong>Publishes image and text post to the LinkedIn Page.</div>
+          <div class="step"><strong>5. Update Sheet Status</strong>Updates the sheet with post status and LinkedIn post reference.</div>
+          <div class="step"><strong>6. Prevent Duplicate Posting</strong>Marks completed posts so the workflow does not publish the same post again.</div>
+        </div>
+      </section>
+
+      <section class="content-card" id="features">
+        <h2>Key Features</h2>
+        <div class="features-grid">
+            <div class="feature"><h3>Sheet-Based Planning</h3><p>Content is prepared directly inside Google Sheets.</p></div>
+            <div class="feature"><h3>Auto Schedule Check</h3><p>Workflow checks date and time before publishing.</p></div>
+            <div class="feature"><h3>Drive Image Download</h3><p>Images are downloaded from Google Drive automatically.</p></div>
+            <div class="feature"><h3>Duplicate Prevention</h3><p>Completed posts are marked to avoid reposting.</p></div>
+        </div>
+      </section>
+
+      <section class="content-card" id="output">
+        <h2>Project Output</h2>
+        <p>These screens show the LinkedIn automation workflow, prepared content process, and publishing output.</p>
+        <div class="gallery">
+          <img src="../assets/images/projects/linekdin-post-2.png" alt="Project output" />
+          <img src="../assets/images/projects/linkedin-post-3.png" alt="Project output" />
+        </div>
+      </section>
+
+      <section class="content-card" id="impact">
+        <h2>Results & Impact</h2>
+        <p>This project was built using n8n, LinkedIn API, Google Sheets, Google Drive, and GitHub Pages to create a reliable and scalable social media automation workflow.</p>
+        <p>It helps businesses save time, publish consistently, and streamline repetitive content scheduling tasks.</p>
+      </section>
+
+      <section class="content-card" id="conclusion">
+        <h2>Conclusion</h2>
+        <p>This LinkedIn Post Automation Agent is a practical system for businesses that want to manage scheduled posts from Google Sheets and publish them automatically without manual follow-up.</p>
+      </section>
+
+      <div class="mobile-project-actions">
+        <a href="lead-generation-automation.html">Lead Gen Automation →</a>
+        <a href="../index.html#projects">← Back to Main</a>
+      </div>
+
+    </main>
+  </div>
+
+  <script src="../project.js"></script>
+</body>
+</html>

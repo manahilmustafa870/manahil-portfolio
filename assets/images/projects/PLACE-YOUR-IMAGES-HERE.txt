@@ -1,0 +1,42 @@
+Drop the following image files here (exact filenames — case matters):
+
+Featured (thumbnails on main page):
+  whatsapp-appointment-agent.png
+  Golden-crumb-bakery.png
+  FB-post-automation.png
+  linkedin-post-automation.png
+  lead-generation-automation.png
+  Cetification-featured.png          (note: original spelling preserved)
+  simple-chatbot-agent.png
+
+Project detail pages (workflow / output screenshots):
+  whatsapp-appointment-agent2.png
+  whatsapp-support-agent-simple.png
+
+  food-ordering-1.png
+  food-ordering-2.jpg
+  food-ordering-3.jpg
+  food-ordering-4.jpg
+  food-ordering-5.jpg
+  food-ordering-6.jpg
+
+  FB-whatsapp-post-1.png
+  FB-post-auto-2.png
+  FB-post-auto-3.png
+
+  linkedin-automation-POST-1.png
+  linekdin-post-2.png                (note: original spelling preserved)
+  linkedin-post-3.png
+
+  lead-genration-auto-1.png          (note: original spelling preserved)
+  lead-generation-auto-2.png
+  lead-generation-auto-3.png
+
+  Certificate-automation-1.png
+  Certificate-automation-2.png
+  Certificate-automation-3.png
+
+  chatbot-1.png
+  chatbot-2.png
+
+Delete this .txt file after you've added your images.
